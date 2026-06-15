@@ -1,0 +1,3 @@
+# Only needed to (re)download market data via download_data.py.
+# The game itself (main.py) runs with the standard library only.
+yfinance>=0.2.40
