@@ -6,9 +6,9 @@ Submit at: https://codeinplace.stanford.edu/cip6/handout/submitfinalproject
 
 - [x] **Title** — see below
 - [x] **Description** — see below
-- [ ] **Thumbnail image** — a screenshot of the game (see below)
-- [ ] **Published link** — your GitHub repository URL (filled in after we push)
-- [ ] **YouTube link** (optional, highly recommended) — short demo video
+- [x] **Thumbnail image** — `thumbnails/thumbnail_B.png` (upload this file)
+- [x] **Published link** — https://github.com/ebstraining02-pixel/time-machine-trader
+- [ ] **YouTube link** (optional) — record gameplay with `YOUTUBE_SCRIPT.md`, then add
 
 ---
 
@@ -35,7 +35,7 @@ lists, loops, functions, file I/O (CSV + JSON) and event-driven graphics.
 
 ## Published link
 
-GitHub: `https://github.com/<your-username>/<repo>`  ← filled in after we push.
+GitHub: **https://github.com/ebstraining02-pixel/time-machine-trader**
 
 ## Thumbnail
 
