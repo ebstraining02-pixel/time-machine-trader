@@ -1,5 +1,7 @@
 # Time Machine Trader ⏳📈
 
+![Time Machine Trader](thumbnails/thumbnail_A.png)
+
 A stock-trading game made for the **Stanford Code in Place 2026** final project.
 
 You start with **$10,000** and travel back to a *secret* moment in NASDAQ
