@@ -1,6 +1,6 @@
 # Time Machine Trader ⏳📈
 
-![Time Machine Trader](thumbnails/thumbnail_A.png)
+![Time Machine Trader](thumbnails/thumbnail_B.png)
 
 A stock-trading game made for the **Stanford Code in Place 2026** final project.
 
